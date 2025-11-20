@@ -1,0 +1,19 @@
+.container{
+    height: 500px;
+    width: 500px;
+    justify-content: center;
+    align-items: center;
+}
+#lgn-btn{
+    background-color: #fff;
+    border-style: none;
+    border-radius: 10px;
+}
+#username{
+    color: #fff;
+}
+.content-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
